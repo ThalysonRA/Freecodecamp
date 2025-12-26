@@ -1,0 +1,33 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Receita de bolo</title>
+    <meta charset="UTF-8">
+  </head>
+  <body>
+    <h1>Vatapá</h1>
+    <p>Essa receita é um creme amarelo onde essa papa é muito gostosa se comer com arroz.</p>
+    <h2>Ingredients</h2>
+    <ul>
+      <li>Leite</li>
+      <li>Frango</li>
+      <li>Leite de coco</li>
+      <li>teste</li>
+    </ul>
+    <h2>
+      Instructions
+    </h2>
+    <ol>
+      <li>Desfie o frango</li>
+      <li>Coloque em uma panela e adicione leite</li>
+      <li>Depois coloque o leite de coco</li>
+      <li>teste</li>
+    </ol>
+    <img src="https://cdn.freecodecamp.org/curriculum/labs/recipe.jpg" alt="tree eggs above the table">
+  </body>
+</html>
+
+** end of index.html **
+
